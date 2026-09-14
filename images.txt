@@ -22,4 +22,5 @@
 #dm8_single:dm8_20251203_x86_Ubuntu22_64
 #mcr.microsoft.com/mssql/server:2017-latest
 #ubuntu:22.04
-docker.io/library/postgres:16.14
+#docker.io/library/postgres:16.14
+mcr.microsoft.com/mssql/server:2019-latest
